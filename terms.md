@@ -32,3 +32,13 @@ Link every policy page in the footer.
 14. **Keyboard navigation:** everything works with Tab, Enter and Esc, with a visible focus outline and a "Skip to content" link. Moving content lasting over 5 seconds needs a pause button (`<button data-anim-pause>`).
 15. **Business details:** real name, address, email, phone, and registration or GST number if any.
 18. **Licences:** use only fonts, images, video, music and icons you have rights to. Keep a list with the source and licence.
+
+## WCAG 2.2 checks
+- Keyboard focus is not hidden behind sticky headers, footers or the cookie banner.
+- Anything done by dragging or swiping also works with a tap or button.
+- Tap targets are at least 24 × 24 CSS px (this add-on aims for 44).
+- Do not ask for the same information twice in one process.
+- Login allows paste and password managers; no memory or puzzle test without another way.
+- Help or contact is in the same place on every page.
+
+Source: https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/

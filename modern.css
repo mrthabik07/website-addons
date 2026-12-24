@@ -1,0 +1,16 @@
+/* Native browser effects, no JavaScript. Older browsers simply show the content. */
+@view-transition { navigation: auto; }               /* fade between pages */
+html { scroll-padding-top: 80px; scroll-padding-bottom: 80px; } /* keeps keyboard focus clear of sticky bars */
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* <section class="reveal"> fades up as it enters the screen */
+    .reveal { animation: wa-reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    /* <div class="scroll-progress"></div> is a reading bar */
+    .scroll-progress { position: fixed; top: 0; left: 0; right: 0; height: 4px; z-index: 99; background: #d40000;
+      transform-origin: 0 50%; animation: wa-grow linear; animation-timeline: scroll(root); }
+  }
+}
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+@keyframes wa-reveal { from { opacity: 0; transform: translateY(32px); } }
+@keyframes wa-grow { from { transform: scaleX(0); } }

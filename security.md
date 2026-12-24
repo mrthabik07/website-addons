@@ -22,3 +22,10 @@ Never print or commit secrets. Back up before database changes. Report each rule
 18. **Stop IDOR bugs.** Check the record belongs to the user on every request.
 19. **Debug mode off in production.** No stack traces or public source of secrets.
 20. **CAPTCHA on public forms.** Verify the token on the server.
+
+## Extra checks from OWASP Top 10:2025
+These are additions, not part of the owner's list.
+- **Software supply chain:** keep a lock file, pin versions, add only packages you trust, protect your GitHub and hosting accounts with two-step login.
+- **Errors and unusual cases:** handle failures safely. If a check fails or crashes, refuse access; never allow it by default.
+
+Source: https://owasp.org/Top10/2025/
